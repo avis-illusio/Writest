@@ -1,0 +1,9 @@
+{
+  "id": "com.example.hello-addon",
+  "name": "示例：基础护眼与字体插件",
+  "version": "1.0.0",
+  "description": "提供了一个羊皮纸护眼主题，并且新增了一款名为 Comic Sans MS 的可用字体选项。",
+  "fonts": ["Comic Sans MS"],
+  "css": "body { background-color: #f4ecd8 !important; color: #333 !important; } .tiptap { background-color: #f4ecd8 !important; }",
+  "js": "console.log('Hello from Writest Addon!');\nif(window.WritestAPI) {\n  console.log('Current settings:', window.WritestAPI.getSettings());\n}"
+}
